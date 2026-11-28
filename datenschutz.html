@@ -89,17 +89,18 @@
           <h2>2. Welche Daten wir verarbeiten</h2>
           <ul>
             <li><strong>Kontodaten:</strong> E-Mail-Adresse, Anzeige-/Kurzname, Passwort (ausschließlich als kryptografischer Hash), Spracheinstellung, Verifizierungsstatus.</li>
-            <li><strong>Inhalte:</strong> von dir und deinen Gruppen erstellte Gruppen, Listen, Einträge (Artikel, Aufgaben, Notizen), Markt-Zuordnungen und Erledigt-Status.</li>
+            <li><strong>Inhalte:</strong> von dir und deinen Gruppen erstellte Gruppen, Listen, Einträge (Artikel, Aufgaben, Notizen, Rezepte, Vorräte), Markt-Zuordnungen und Erledigt-Status.</li>
+            <li><strong>Fehlerberichte:</strong> Stürzt die Android-App ab oder tritt in der Web-App oder auf dem Server ein Fehler auf, wird ein technischer Bericht erstellt: Fehlermeldung und Programmstelle, Zeitpunkt, App-Version, Gerätemodell bzw. Browser, Betriebssystem und eine zufällige Kennung der Installation. Deine Listeninhalte, dein Name und deine E-Mail-Adresse sind darin nicht enthalten.</li>
             <li><strong>Push-Benachrichtigungen:</strong> Geräte-Token (Firebase Cloud Messaging), um Benachrichtigungen zuzustellen.</li>
             <li><strong>Server-Logdaten:</strong> beim Hosting anfallende technische Daten wie IP-Adresse, Zeitpunkt und aufgerufene Ressource.</li>
             <li><strong>Lokale Speicherung:</strong> Anmelde-Token und Spracheinstellung werden lokal im Browser bzw. auf dem Gerät gespeichert. <strong>Keine Tracking-Cookies, keine Werbung.</strong></li>
-            <li><strong>Reichweitenmessung (nur Website merkio.de):</strong> Um zu sehen, wie viele Besucher die Website hat und welche Seiten sie aufrufen, nutzen wir Cloudflare Web Analytics. Dafür lädt dein Browser ein kleines Skript von Cloudflare und meldet den Aufruf einer Seite mit Adresse, Zeitpunkt, Herkunftsseite (Referrer), Browser, Betriebssystem, Bildschirmgröße und Ladezeit. Cloudflare setzt dabei keine Cookies, speichert nichts in deinem Browser, bildet keine Nutzerprofile und erkennt dich weder auf dieser noch auf anderen Websites wieder; aus der IP-Adresse wird nur das Land abgeleitet. Wir sehen ausschließlich zusammengefasste Zahlen. Web-App und Android-App messen nichts.</li>
+            <li><strong>Reichweitenmessung (nur Website merkio.de):</strong> Um zu sehen, wie viele Besucher die Website hat und welche Seiten sie aufrufen, nutzen wir Cloudflare Web Analytics. Dafür lädt dein Browser ein kleines Skript von Cloudflare und meldet den Aufruf einer Seite mit Adresse, Zeitpunkt, Herkunftsseite (Referrer), Browser, Betriebssystem, Bildschirmgröße und Ladezeit. Cloudflare setzt dabei keine Cookies, speichert nichts in deinem Browser, bildet keine Nutzerprofile und erkennt dich weder auf dieser noch auf anderen Websites wieder; aus der IP-Adresse wird nur das Land abgeleitet. Wir sehen ausschließlich zusammengefasste Zahlen. Web-App und Android-App messen keine Nutzung.</li>
           </ul>
 
           <h2>3. Zwecke und Rechtsgrundlagen</h2>
           <ul>
             <li><strong>Vertragserfüllung</strong> (Art. 6 Abs. 1 lit. b DSGVO): Bereitstellung des Dienstes – Konto, Listen, Echtzeit-Synchronisation in Gruppen.</li>
-            <li><strong>Berechtigtes Interesse</strong> (Art. 6 Abs. 1 lit. f DSGVO): sicherer und stabiler Betrieb, Missbrauchs- und Fehlervermeidung sowie eine Reichweitenmessung der Website ohne Cookies und ohne Wiedererkennung, um sie zu verbessern.</li>
+            <li><strong>Berechtigtes Interesse</strong> (Art. 6 Abs. 1 lit. f DSGVO): sicherer und stabiler Betrieb, Missbrauchs- und Fehlervermeidung (einschließlich der Fehlerberichte) sowie eine Reichweitenmessung der Website ohne Cookies und ohne Wiedererkennung, um sie zu verbessern.</li>
             <li><strong>Einwilligung</strong> (Art. 6 Abs. 1 lit. a DSGVO): Push-Benachrichtigungen, die du über die Geräteberechtigung freigibst und jederzeit widerrufen kannst.</li>
           </ul>
 
@@ -112,6 +113,8 @@
             <li><strong>Anthropic</strong> (Anthropic PBC) – KI-Funktionen: Kategorisierung von Einträgen, Einlesen von Rezepten und allgemeiner Name gescannter Produkte (dafür nur Produktname, Marke und Kategorien laut OpenFoodFacts). Dabei wird der dafür eingegebene Text (z. B. Artikelname oder Rezept) zur Verarbeitung an Anthropic übermittelt; beim Einlesen eines Rezepts auch die dafür hochgeladene Datei (z. B. PDF, Foto) bzw. der Inhalt der angegebenen Webseite. Das fertige Rezept und sein Foto werden bei den Listen der Gruppe gespeichert.</li>
             <li><strong>OpenFoodFacts</strong> – Produktvorschläge und Barcode-Scan: dein Suchbegriff bzw. die Nummer eines gescannten Strichcodes wird von unserem Server zur Abfrage an OpenFoodFacts (bzw. Open Beauty Facts / Open Products Facts) gesendet. Die Kamerabilder beim Scannen werden nur auf deinem Gerät ausgewertet und nicht übertragen.</li>
             <li><strong>Google Firebase Cloud Messaging</strong> (Google Ireland/LLC) – Zustellung von Push-Benachrichtigungen.</li>
+            <li><strong>Google Firebase Crashlytics</strong> (Google Ireland/LLC) – Absturzberichte der Android-App.</li>
+            <li><strong>GlitchTip</strong> – Fehlerberichte der Web-App und des Servers.</li>
             <li><strong>Cloudflare Web Analytics</strong> (Cloudflare, Inc., USA) – Reichweitenmessung der Website merkio.de. Cloudflare ist nach dem EU-US Data Privacy Framework zertifiziert.</li>
           </ul>
           <p>Einige dieser Anbieter können Daten außerhalb der EU (z. B. in den USA) verarbeiten. In diesen Fällen stützen wir die Übermittlung auf geeignete Garantien wie die Standardvertragsklauseln der EU-Kommission.</p>
@@ -161,17 +164,18 @@
           <h2>2. Data we process</h2>
           <ul>
             <li><strong>Account data:</strong> email address, display/short name, password (stored only as a cryptographic hash), language preference, verification status.</li>
-            <li><strong>Content:</strong> the groups, lists, entries (items, tasks, notes), store assignments and completion status you and your groups create.</li>
+            <li><strong>Content:</strong> the groups, lists, entries (items, tasks, notes, recipes, pantry items), store assignments and completion status you and your groups create.</li>
+            <li><strong>Error reports:</strong> if the Android app crashes or an error occurs in the web app or on the server, a technical report is created: error message and code location, time, app version, device model or browser, operating system and a random identifier of the installation. It does not contain your list content, your name or your email address.</li>
             <li><strong>Push notifications:</strong> a device token (Firebase Cloud Messaging) used to deliver notifications.</li>
             <li><strong>Server logs:</strong> technical data generated by hosting, such as IP address, timestamp and the requested resource.</li>
             <li><strong>Local storage:</strong> login tokens and your language setting are stored locally in the browser or on the device. <strong>No tracking cookies, no advertising.</strong></li>
-            <li><strong>Audience measurement (website merkio.de only):</strong> to see how many visitors the website has and which pages they open, we use Cloudflare Web Analytics. For this, your browser loads a small script from Cloudflare and reports each page view with address, time, referring page (referrer), browser, operating system, screen size and loading time. Cloudflare sets no cookies, stores nothing in your browser, builds no user profiles and does not recognise you again, neither on this website nor on others; only the country is derived from the IP address. We only see aggregated figures. The web app and the Android app measure nothing.</li>
+            <li><strong>Audience measurement (website merkio.de only):</strong> to see how many visitors the website has and which pages they open, we use Cloudflare Web Analytics. For this, your browser loads a small script from Cloudflare and reports each page view with address, time, referring page (referrer), browser, operating system, screen size and loading time. Cloudflare sets no cookies, stores nothing in your browser, builds no user profiles and does not recognise you again, neither on this website nor on others; only the country is derived from the IP address. We only see aggregated figures. The web app and the Android app do not measure usage.</li>
           </ul>
 
           <h2>3. Purposes and legal bases</h2>
           <ul>
             <li><strong>Performance of a contract</strong> (Art. 6(1)(b) GDPR): providing the service – account, lists, real-time sync within groups.</li>
-            <li><strong>Legitimate interest</strong> (Art. 6(1)(f) GDPR): secure and stable operation, prevention of abuse and errors, and audience measurement of the website without cookies or recognition, in order to improve it.</li>
+            <li><strong>Legitimate interest</strong> (Art. 6(1)(f) GDPR): secure and stable operation, prevention of abuse and errors (including the error reports), and audience measurement of the website without cookies or recognition, in order to improve it.</li>
             <li><strong>Consent</strong> (Art. 6(1)(a) GDPR): push notifications, which you enable via the device permission and can revoke at any time.</li>
           </ul>
 
@@ -184,6 +188,8 @@
             <li><strong>Anthropic</strong> (Anthropic PBC) – AI features: categorising entries, importing recipes and the general name of scanned products (only the product name, brand and categories from OpenFoodFacts are used for this). The text you enter for this (e.g. an item name or recipe) is sent to Anthropic for processing; when importing a recipe, so is the file you upload for it (e.g. a PDF or photo) or the content of the web page you specify. The resulting recipe and its photo are stored with the group’s lists.</li>
             <li><strong>OpenFoodFacts</strong> – product suggestions and barcode scanning: your search term or the number of a scanned barcode is sent from our server to OpenFoodFacts (or Open Beauty Facts / Open Products Facts) for the lookup. Camera images taken while scanning are only processed on your device and are not transmitted.</li>
             <li><strong>Google Firebase Cloud Messaging</strong> (Google Ireland/LLC) – delivery of push notifications.</li>
+            <li><strong>Google Firebase Crashlytics</strong> (Google Ireland/LLC) – crash reports of the Android app.</li>
+            <li><strong>GlitchTip</strong> – error reports of the web app and the server.</li>
             <li><strong>Cloudflare Web Analytics</strong> (Cloudflare, Inc., USA) – audience measurement of the website merkio.de. Cloudflare is certified under the EU-US Data Privacy Framework.</li>
           </ul>
           <p>Some of these providers may process data outside the EU (e.g. in the USA). In such cases we rely on appropriate safeguards such as the EU Commission's Standard Contractual Clauses.</p>
@@ -233,17 +239,18 @@
           <h2>2. Données que nous traitons</h2>
           <ul>
             <li><strong>Données de compte :</strong> adresse e-mail, nom d’affichage/abrégé, mot de passe (stocké uniquement sous forme de hachage cryptographique), préférence de langue, statut de vérification.</li>
-            <li><strong>Contenus :</strong> les groupes, listes, entrées (articles, tâches, notes), affectations de magasins et statuts d’achèvement que vous et vos groupes créez.</li>
+            <li><strong>Contenus :</strong> les groupes, listes, entrées (articles, tâches, notes, recettes, provisions), affectations de magasins et statuts d’achèvement que vous et vos groupes créez.</li>
+            <li><strong>Rapports d’erreur :</strong> si l’application Android plante ou si une erreur survient dans l’appli web ou sur le serveur, un rapport technique est créé : message d’erreur et emplacement dans le code, heure, version de l’appli, modèle d’appareil ou navigateur, système d’exploitation et un identifiant aléatoire de l’installation. Il ne contient ni le contenu de vos listes, ni votre nom, ni votre adresse e-mail.</li>
             <li><strong>Notifications push :</strong> un jeton d’appareil (Firebase Cloud Messaging) servant à délivrer les notifications.</li>
             <li><strong>Journaux du serveur :</strong> données techniques générées par l’hébergement, telles que l’adresse IP, l’horodatage et la ressource demandée.</li>
             <li><strong>Stockage local :</strong> les jetons de connexion et votre préférence de langue sont stockés localement dans le navigateur ou sur l’appareil. <strong>Aucun cookie de suivi, aucune publicité.</strong></li>
-            <li><strong>Mesure d’audience (site merkio.de uniquement) :</strong> pour savoir combien de visiteurs le site reçoit et quelles pages ils consultent, nous utilisons Cloudflare Web Analytics. Votre navigateur charge pour cela un petit script de Cloudflare et signale chaque page consultée avec l’adresse, l’heure, la page de provenance (referrer), le navigateur, le système d’exploitation, la taille de l’écran et le temps de chargement. Cloudflare ne dépose aucun cookie, n’enregistre rien dans votre navigateur, ne crée aucun profil et ne vous reconnaît pas, ni sur ce site ni sur d’autres ; seul le pays est déduit de l’adresse IP. Nous ne voyons que des chiffres agrégés. L’appli web et l’application Android ne mesurent rien.</li>
+            <li><strong>Mesure d’audience (site merkio.de uniquement) :</strong> pour savoir combien de visiteurs le site reçoit et quelles pages ils consultent, nous utilisons Cloudflare Web Analytics. Votre navigateur charge pour cela un petit script de Cloudflare et signale chaque page consultée avec l’adresse, l’heure, la page de provenance (referrer), le navigateur, le système d’exploitation, la taille de l’écran et le temps de chargement. Cloudflare ne dépose aucun cookie, n’enregistre rien dans votre navigateur, ne crée aucun profil et ne vous reconnaît pas, ni sur ce site ni sur d’autres ; seul le pays est déduit de l’adresse IP. Nous ne voyons que des chiffres agrégés. L’appli web et l’application Android ne mesurent pas l’utilisation.</li>
           </ul>
 
           <h2>3. Finalités et bases légales</h2>
           <ul>
             <li><strong>Exécution d’un contrat</strong> (art. 6, §1, b RGPD) : fourniture du service – compte, listes, synchronisation en temps réel au sein des groupes.</li>
-            <li><strong>Intérêt légitime</strong> (art. 6, §1, f RGPD) : fonctionnement sûr et stable, prévention des abus et des erreurs, ainsi que la mesure d’audience du site sans cookies ni reconnaissance, afin de l’améliorer.</li>
+            <li><strong>Intérêt légitime</strong> (art. 6, §1, f RGPD) : fonctionnement sûr et stable, prévention des abus et des erreurs (y compris les rapports d’erreur), ainsi que la mesure d’audience du site sans cookies ni reconnaissance, afin de l’améliorer.</li>
             <li><strong>Consentement</strong> (art. 6, §1, a RGPD) : notifications push, que vous activez via l’autorisation de l’appareil et pouvez révoquer à tout moment.</li>
           </ul>
 
@@ -256,6 +263,8 @@
             <li><strong>Anthropic</strong> (Anthropic PBC) – fonctions d’IA : catégorisation des entrées, import de recettes et nom général des produits scannés (seuls le nom du produit, la marque et les catégories issus d’OpenFoodFacts sont utilisés). Le texte que vous saisissez à cette fin (p. ex. un nom d’article ou une recette) est transmis à Anthropic pour traitement ; lors de l’import d’une recette, il en va de même du fichier que vous téléversez (p. ex. PDF, photo) ou du contenu de la page web indiquée. La recette obtenue et sa photo sont enregistrées avec les listes du groupe.</li>
             <li><strong>OpenFoodFacts</strong> – suggestions de produits et scan de codes-barres : votre terme de recherche ou le numéro d’un code-barres scanné est envoyé par notre serveur à OpenFoodFacts (ou Open Beauty Facts / Open Products Facts) pour la recherche. Les images de l’appareil photo lors du scan sont analysées uniquement sur votre appareil et ne sont pas transmises.</li>
             <li><strong>Google Firebase Cloud Messaging</strong> (Google Ireland/LLC) – distribution des notifications push.</li>
+            <li><strong>Google Firebase Crashlytics</strong> (Google Ireland/LLC) – rapports de plantage de l’application Android.</li>
+            <li><strong>GlitchTip</strong> – rapports d’erreur de l’appli web et du serveur.</li>
             <li><strong>Cloudflare Web Analytics</strong> (Cloudflare, Inc., États-Unis) – mesure d’audience du site merkio.de. Cloudflare est certifiée selon l’EU-US Data Privacy Framework.</li>
           </ul>
           <p>Certains de ces prestataires peuvent traiter des données en dehors de l’UE (p. ex. aux États-Unis). Dans ces cas, nous nous appuyons sur des garanties appropriées telles que les clauses contractuelles types de la Commission européenne.</p>
