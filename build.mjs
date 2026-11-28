@@ -534,7 +534,7 @@ ${jsonLd(c, l)}
             <span class="btn-note">${c.btnNoteWeb}</span>
           </div>
           <div class="btn-col">
-            <a class="play-badge" href="${PLAY}"><img src="/badges/google-play-${l}.png" alt="${esc(c.playAlt)}" height="64" /></a>
+            <a class="play-badge" href="${PLAY}"><img src="/badges/google-play-${l}.svg" alt="${esc(c.playAlt)}" height="64" /></a>
             <span class="btn-note">${c.btnNoteAndroid} · <a href="${APK}">${c.apkLink}</a></span>
           </div>
         </div>
@@ -584,7 +584,7 @@ ${stepsHtml(c.web.steps)}
             <ol class="ministeps">
 ${stepsHtml(c.android.steps)}
             </ol>
-            <a class="play-badge" href="${PLAY}"><img src="/badges/google-play-${l}.png" alt="${esc(c.playAlt)}" height="56" /></a>
+            <a class="play-badge" href="${PLAY}"><img src="/badges/google-play-${l}.svg" alt="${esc(c.playAlt)}" height="56" /></a>
             <a class="apk-link" href="${APK}">${c.apkLink}</a>
           </div>
         </div>
