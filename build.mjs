@@ -13,6 +13,7 @@ const SITE = 'https://merkio.de'
 const YEAR = new Date().getFullYear()
 const APK = 'https://github.com/achrista/merkio-web/releases/latest/download/merkio.apk'
 const APP = 'https://app.merkio.de'
+const PLAY = 'https://play.google.com/store/apps/details?id=com.merkio.app'
 
 const LANGS = ['de', 'en', 'fr']
 const pathFor = (l) => (l === 'de' ? '/' : `/${l}/`)
@@ -28,7 +29,9 @@ const C = {
     btnWeb: 'Web-App öffnen',
     btnAndroid: 'Android-App (APK)',
     btnNoteWeb: 'Kostenlos · ohne Installation · auch für iPhone & iPad',
-    btnNoteAndroid: 'Kostenlos · Android 7.0 oder neuer (APK)',
+    btnNoteAndroid: 'Kostenlos · Android 7.0 oder neuer',
+    playAlt: 'Jetzt bei Google Play',
+    apkLink: 'oder APK direkt herunterladen',
     featuresTitle: 'Was merkio kann',
     shotsTitle: "So sieht merkio aus",
     shots: ["Abhaken – alle sehen es sofort", "Gemeinsam mit Familie, WG oder Verein", "Rezepte einlesen, Zutaten auf die Liste", "Wissen, was noch da ist", "Scannen statt tippen", "Aufgaben verteilen und erledigen", "Notizen für alles, was zählt", "Sortiert, wie dein Markt aufgebaut ist"],
@@ -58,11 +61,11 @@ const C = {
     },
     android: {
       title: 'Android-App',
-      desc: 'Native App als Direkt-Download – mit Push-Benachrichtigungen.',
-      steps: ['Tippe auf „Android-App (APK)“ – die Datei <code>merkio.apk</code> wird gespeichert.', 'Beim Öffnen die Installation aus unbekannter Quelle erlauben, wenn Android fragt.', 'App öffnen, Konto anlegen, Gruppe erstellen oder beitreten – fertig.'],
+      desc: 'Native App bei Google Play – mit Push-Benachrichtigungen.',
+      steps: ['Tippe auf „Jetzt bei Google Play“ und installiere merkio.', 'App öffnen, Konto anlegen, Gruppe erstellen oder beitreten – fertig.'],
       cta: 'APK herunterladen',
     },
-    hint: '<strong>Hinweis:</strong> Beide Varianten nutzen dasselbe Konto und dieselben Listen – du kannst frei zwischen Web-App und Android-App wechseln. Die Android-App wird als Direkt-Download außerhalb des Play Stores angeboten und stammt direkt vom Entwickler.',
+    hint: '<strong>Hinweis:</strong> Beide Varianten nutzen dasselbe Konto und dieselben Listen – du kannst frei zwischen Web-App und Android-App wechseln. Die Android-App gibt es bei Google Play; wer möchte, kann sie auch direkt als APK herunterladen.',
     faqTitle: 'Häufige Fragen',
     faq: [
       { q: 'Wie kann ich eine Einkaufsliste in Echtzeit mit anderen teilen?', a: 'Erstelle in merkio eine Gruppe und lade Familie, Mitbewohner oder Vereinsmitglieder per Einladungscode oder Link ein. Jede Änderung – etwa ein abgehakter Artikel – erscheint sofort bei allen Mitgliedern, ganz ohne die Seite zu aktualisieren.' },
@@ -91,7 +94,9 @@ const C = {
     btnWeb: 'Open web app',
     btnAndroid: 'Android app (APK)',
     btnNoteWeb: 'Free · no install · works on iPhone & iPad too',
-    btnNoteAndroid: 'Free · Android 7.0 or newer (APK)',
+    btnNoteAndroid: 'Free · Android 7.0 or newer',
+    playAlt: 'Get it on Google Play',
+    apkLink: 'or download the APK directly',
     featuresTitle: 'What merkio can do',
     shotsTitle: "See merkio in action",
     shots: ["Tick it off – everyone sees it instantly", "Together with family, flatmates or club", "Import recipes, add ingredients to the list", "Know what you have at home", "Scan instead of typing", "Share tasks and get them done", "Notes for everything that matters", "Sorted the way your store is laid out"],
@@ -121,11 +126,11 @@ const C = {
     },
     android: {
       title: 'Android app',
-      desc: 'Native app as a direct download – with push notifications.',
-      steps: ['Tap “Android app (APK)” – the file <code>merkio.apk</code> will be saved.', 'When opening it, allow installation from unknown sources if Android asks.', 'Open the app, create an account, create or join a group – done.'],
+      desc: 'Native app on Google Play – with push notifications.',
+      steps: ['Tap “Get it on Google Play” and install merkio.', 'Open the app, create an account, create or join a group – done.'],
       cta: 'Download APK',
     },
-    hint: '<strong>Note:</strong> both versions use the same account and the same lists – switch freely between the web app and the Android app. The Android app is offered as a direct download outside the Play Store and comes straight from the developer.',
+    hint: '<strong>Note:</strong> both versions use the same account and the same lists – switch freely between the web app and the Android app. The Android app is available on Google Play; you can also download the APK directly if you prefer.',
     faqTitle: 'Frequently asked questions',
     faq: [
       { q: 'How can I share a shopping list with others in real time?', a: 'Create a group in merkio and invite family, flatmates or club members via invite code or link. Every change – such as a checked-off item – appears instantly for all members, with no need to refresh.' },
@@ -154,7 +159,9 @@ const C = {
     btnWeb: 'Ouvrir l’appli web',
     btnAndroid: 'Application Android (APK)',
     btnNoteWeb: 'Gratuit · sans installation · aussi pour iPhone & iPad',
-    btnNoteAndroid: 'Gratuit · Android 7.0 ou plus récent (APK)',
+    btnNoteAndroid: 'Gratuit · Android 7.0 ou plus récent',
+    playAlt: 'Disponible sur Google Play',
+    apkLink: 'ou télécharger l’APK directement',
     featuresTitle: 'Ce que merkio sait faire',
     shotsTitle: "Découvrez merkio",
     shots: ["Cochez – tout le monde le voit aussitôt", "En famille, en coloc ou en association", "Importez des recettes, ajoutez les ingrédients", "Sachez ce qu’il vous reste", "Scannez au lieu de taper", "Répartissez et accomplissez les tâches", "Des notes pour tout ce qui compte", "Triées selon le plan de votre magasin"],
@@ -184,11 +191,11 @@ const C = {
     },
     android: {
       title: 'Application Android',
-      desc: 'Application native en téléchargement direct – avec notifications push.',
-      steps: ['Touchez « Application Android (APK) » – le fichier <code>merkio.apk</code> sera enregistré.', 'À l’ouverture, autorisez l’installation de sources inconnues si Android le demande.', 'Ouvrez l’application, créez un compte, créez ou rejoignez un groupe – terminé.'],
+      desc: 'Application native sur Google Play – avec notifications push.',
+      steps: ['Touchez « Disponible sur Google Play » et installez merkio.', 'Ouvrez l’application, créez un compte, créez ou rejoignez un groupe – terminé.'],
       cta: 'Télécharger l’APK',
     },
-    hint: '<strong>Remarque :</strong> les deux versions utilisent le même compte et les mêmes listes – passez librement de l’appli web à l’application Android. L’application Android est proposée en téléchargement direct, hors Play Store, et provient directement du développeur.',
+    hint: '<strong>Remarque :</strong> les deux versions utilisent le même compte et les mêmes listes – passez librement de l’appli web à l’application Android. L’application Android est disponible sur Google Play ; vous pouvez aussi télécharger l’APK directement.',
     faqTitle: 'Questions fréquentes',
     faq: [
       { q: 'Comment partager une liste de courses en temps réel avec d’autres ?', a: 'Créez un groupe dans merkio et invitez votre famille, vos colocataires ou les membres de votre association par code d’invitation ou par lien. Chaque modification – par exemple un article coché – apparaît instantanément pour tous les membres, sans rafraîchir la page.' },
@@ -236,7 +243,8 @@ function jsonLd(c, l) {
     inLanguage: l,
     description: c.desc,
     image: SITE + '/og-image.png',
-    softwareVersion: '1.0.19',
+    softwareVersion: '1.0.20',
+    installUrl: PLAY,
     featureList: c.features.map((f) => f.title),
     author: { '@type': 'Organization', name: 'Christa Consult', url: SITE },
   }
@@ -399,6 +407,11 @@ ${jsonLd(c, l)}
     }
     .btn.secondary:hover { background: #eaf2fc; }
     .btn.sm { font-size: 15px; padding: 12px 22px; }
+    .play-badge { display: inline-block; line-height: 0; }
+    .play-badge img { height: 64px; width: auto; }
+    .option .play-badge img { height: 56px; }
+    .btn-note a, .apk-link { color: var(--blue); }
+    .apk-link { display: block; margin-top: 8px; font-size: 14px; }
     .btn-note { display: block; margin-top: 0; font-size: 14px; color: var(--muted); text-align: center; max-width: 260px; }
 
     section.block { padding: 56px 0; }
@@ -521,11 +534,8 @@ ${jsonLd(c, l)}
             <span class="btn-note">${c.btnNoteWeb}</span>
           </div>
           <div class="btn-col">
-            <a class="btn secondary" href="${APK}">
-              ${DL_ICON}
-              <span>${c.btnAndroid}</span>
-            </a>
-            <span class="btn-note">${c.btnNoteAndroid}</span>
+            <a class="play-badge" href="${PLAY}"><img src="/badges/google-play-${l}.png" alt="${esc(c.playAlt)}" height="64" /></a>
+            <span class="btn-note">${c.btnNoteAndroid} · <a href="${APK}">${c.apkLink}</a></span>
           </div>
         </div>
       </div>
@@ -574,7 +584,8 @@ ${stepsHtml(c.web.steps)}
             <ol class="ministeps">
 ${stepsHtml(c.android.steps)}
             </ol>
-            <a class="btn sm secondary" href="${APK}">${c.android.cta}</a>
+            <a class="play-badge" href="${PLAY}"><img src="/badges/google-play-${l}.png" alt="${esc(c.playAlt)}" height="56" /></a>
+            <a class="apk-link" href="${APK}">${c.apkLink}</a>
           </div>
         </div>
         <div class="hint">${c.hint}</div>

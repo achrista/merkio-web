@@ -29,7 +29,7 @@
   <meta name="twitter:description" content="merkio – share shopping lists, to-do lists, notes, recipes and inventories in real time with family, flatmates or your club – with barcode scanning. Free as a web app in the browser (iPhone too) or as an Android app." />
   <meta name="twitter:image" content="https://merkio.de/og-image.png" />
 
-  <script type="application/ld+json">{"@context":"https://schema.org","@type":"SoftwareApplication","name":"merkio","operatingSystem":"Android, Web","applicationCategory":"ProductivityApplication","offers":{"@type":"Offer","price":"0","priceCurrency":"EUR"},"url":"https://merkio.de/en/","inLanguage":"en","description":"merkio – share shopping lists, to-do lists, notes, recipes and inventories in real time with family, flatmates or your club – with barcode scanning. Free as a web app in the browser (iPhone too) or as an Android app.","image":"https://merkio.de/og-image.png","softwareVersion":"1.0.19","featureList":["Real-time sync","Groups","Recipes","Inventory","Barcode scan","Sorted by store","To-do lists","Notes","Works offline","Multilingual","Notifications","Free"],"author":{"@type":"Organization","name":"Christa Consult","url":"https://merkio.de"}}</script>
+  <script type="application/ld+json">{"@context":"https://schema.org","@type":"SoftwareApplication","name":"merkio","operatingSystem":"Android, Web","applicationCategory":"ProductivityApplication","offers":{"@type":"Offer","price":"0","priceCurrency":"EUR"},"url":"https://merkio.de/en/","inLanguage":"en","description":"merkio – share shopping lists, to-do lists, notes, recipes and inventories in real time with family, flatmates or your club – with barcode scanning. Free as a web app in the browser (iPhone too) or as an Android app.","image":"https://merkio.de/og-image.png","softwareVersion":"1.0.20","installUrl":"https://play.google.com/store/apps/details?id=com.merkio.app","featureList":["Real-time sync","Groups","Recipes","Inventory","Barcode scan","Sorted by store","To-do lists","Notes","Works offline","Multilingual","Notifications","Free"],"author":{"@type":"Organization","name":"Christa Consult","url":"https://merkio.de"}}</script>
   <script type="application/ld+json">{"@context":"https://schema.org","@type":"Organization","name":"Christa Consult","url":"https://merkio.de","logo":"https://merkio.de/logomerkio1.png"}</script>
   <script type="application/ld+json">{"@context":"https://schema.org","@type":"FAQPage","mainEntity":[{"@type":"Question","name":"How can I share a shopping list with others in real time?","acceptedAnswer":{"@type":"Answer","text":"Create a group in merkio and invite family, flatmates or club members via invite code or link. Every change – such as a checked-off item – appears instantly for all members, with no need to refresh."}},{"@type":"Question","name":"Is merkio really free?","acceptedAnswer":{"@type":"Answer","text":"Yes. merkio is completely free – no ads, no hidden costs and no subscription."}},{"@type":"Question","name":"Do I need to install anything? Does merkio work on iPhone?","acceptedAnswer":{"@type":"Answer","text":"No, you can use merkio as a web app right in your browser – on iPhone, iPad, Android and PC, with no installation. There is also a free native Android app."}},{"@type":"Question","name":"Who is merkio for?","acceptedAnswer":{"@type":"Answer","text":"For families, flat-shares, clubs and teams – or just for yourself. Anywhere lists are shared and tasks are divided up."}},{"@type":"Question","name":"Can I manage shopping lists and to-do lists together?","acceptedAnswer":{"@type":"Answer","text":"Yes. merkio offers shopping lists, to-do lists with priorities (A/B/C), due dates and assignees, notes lists, a recipe collection and inventory lists – all in one place."}},{"@type":"Question","name":"How do recipes work?","acceptedAnswer":{"@type":"Answer","text":"Create a recipe list and add recipes: by link (e.g. a recipe site or Instagram), as a PDF – scans too –, Word or text file, as a photo or pasted text. merkio reads the ingredients, the preparation and the photo of the dish, files the recipe under a category and labels its origin, such as “Family recipe”. In the recipe you choose the servings and add the ingredients to a shopping list with one tap; in the shopping list the same works via “Import recipe” – there, just naming a dish is enough too."}},{"@type":"Question","name":"How do I manage my inventory?","acceptedAnswer":{"@type":"Answer","text":"Create a list of the type “Inventory” – for example for the freezer, the pantry or a club’s sports equipment. Every item has a stock that you change with − and +, and optionally a location (e.g. “Drawer 2”), a best-before date and a minimum stock. Items about to expire are highlighted in colour, empty ones move to “Out of stock”, and one tap puts an item on the shopping list."}},{"@type":"Question","name":"How does barcode scanning work – also with products from abroad?","acceptedAnswer":{"@type":"Answer","text":"Tap the scan icon and point the camera at the barcode. merkio looks the product up in the worldwide Open Food Facts database and enters its general name, such as “Milk” instead of the exact variety. Barcodes (EAN) are international, so this also works with products from other countries. If the database does not know a product, you enter the name once – merkio remembers it for your group. Camera images are only processed on your device."}}]}</script>
 
@@ -105,6 +105,11 @@
     }
     .btn.secondary:hover { background: #eaf2fc; }
     .btn.sm { font-size: 15px; padding: 12px 22px; }
+    .play-badge { display: inline-block; line-height: 0; }
+    .play-badge img { height: 64px; width: auto; }
+    .option .play-badge img { height: 56px; }
+    .btn-note a, .apk-link { color: var(--blue); }
+    .apk-link { display: block; margin-top: 8px; font-size: 14px; }
     .btn-note { display: block; margin-top: 0; font-size: 14px; color: var(--muted); text-align: center; max-width: 260px; }
 
     section.block { padding: 56px 0; }
@@ -229,11 +234,8 @@
             <span class="btn-note">Free · no install · works on iPhone & iPad too</span>
           </div>
           <div class="btn-col">
-            <a class="btn secondary" href="https://github.com/achrista/merkio-web/releases/latest/download/merkio.apk">
-              <svg viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg"><path d="M12 3v12m0 0l-4-4m4 4l4-4M5 21h14" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg>
-              <span>Android app (APK)</span>
-            </a>
-            <span class="btn-note">Free · Android 7.0 or newer (APK)</span>
+            <a class="play-badge" href="https://play.google.com/store/apps/details?id=com.merkio.app"><img src="/badges/google-play-en.png" alt="Get it on Google Play" height="64" /></a>
+            <span class="btn-note">Free · Android 7.0 or newer · <a href="https://github.com/achrista/merkio-web/releases/latest/download/merkio.apk">or download the APK directly</a></span>
           </div>
         </div>
       </div>
@@ -346,16 +348,16 @@
           <div class="option">
             <div class="ico">🤖</div>
             <h3>Android app</h3>
-            <p>Native app as a direct download – with push notifications.</p>
+            <p>Native app on Google Play – with push notifications.</p>
             <ol class="ministeps">
-              <li>Tap “Android app (APK)” – the file <code>merkio.apk</code> will be saved.</li>
-              <li>When opening it, allow installation from unknown sources if Android asks.</li>
+              <li>Tap “Get it on Google Play” and install merkio.</li>
               <li>Open the app, create an account, create or join a group – done.</li>
             </ol>
-            <a class="btn sm secondary" href="https://github.com/achrista/merkio-web/releases/latest/download/merkio.apk">Download APK</a>
+            <a class="play-badge" href="https://play.google.com/store/apps/details?id=com.merkio.app"><img src="/badges/google-play-en.png" alt="Get it on Google Play" height="56" /></a>
+            <a class="apk-link" href="https://github.com/achrista/merkio-web/releases/latest/download/merkio.apk">or download the APK directly</a>
           </div>
         </div>
-        <div class="hint"><strong>Note:</strong> both versions use the same account and the same lists – switch freely between the web app and the Android app. The Android app is offered as a direct download outside the Play Store and comes straight from the developer.</div>
+        <div class="hint"><strong>Note:</strong> both versions use the same account and the same lists – switch freely between the web app and the Android app. The Android app is available on Google Play; you can also download the APK directly if you prefer.</div>
       </div>
     </section>
 
