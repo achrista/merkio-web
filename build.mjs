@@ -77,6 +77,7 @@ const C = {
     footerImprint: 'Impressum',
     footerPrivacy: 'Datenschutz',
     footerLicenses: 'Lizenzen',
+    footerTerms: 'Nutzungsbedingungen',
     langAria: 'Sprache',
     skipToApp: 'Zur Web-App',
   },
@@ -137,6 +138,7 @@ const C = {
     footerImprint: 'Imprint',
     footerPrivacy: 'Privacy Policy',
     footerLicenses: 'Licenses',
+    footerTerms: 'Terms of Use',
     langAria: 'Language',
     skipToApp: 'Go to web app',
   },
@@ -197,6 +199,7 @@ const C = {
     footerImprint: 'Mentions légales',
     footerPrivacy: 'Confidentialité',
     footerLicenses: 'Licences',
+    footerTerms: 'Conditions d’utilisation',
     langAria: 'Langue',
     skipToApp: 'Vers l’appli web',
   },
@@ -568,6 +571,7 @@ ${faqHtml(c)}
         &nbsp;·&nbsp; <a href="/impressum.html">${c.footerImprint}</a>
         &nbsp;·&nbsp; <a href="/datenschutz.html">${c.footerPrivacy}</a>
         &nbsp;·&nbsp; <a href="/lizenzen.html">${c.footerLicenses}</a>
+        &nbsp;·&nbsp; <a href="/nutzungsbedingungen.html">${c.footerTerms}</a>
       </p>
     </div>
   </footer>
