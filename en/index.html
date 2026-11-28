@@ -113,6 +113,14 @@
       text-align: center; margin-bottom: 40px;
     }
 
+    .shots-block { padding-bottom: 40px; }
+    .shots {
+      display: flex; gap: 18px; overflow-x: auto; scroll-snap-type: x mandatory;
+      padding: 4px max(20px, calc((100vw - 1100px) / 2)) 18px; scrollbar-width: thin;
+    }
+    .shot { flex: 0 0 auto; width: clamp(200px, 26vw, 260px); scroll-snap-align: center; }
+    .shot img { width: 100%; height: auto; display: block; border-radius: 18px; box-shadow: 0 10px 28px rgba(20,28,40,0.18); }
+
     .features { display: grid; grid-template-columns: repeat(auto-fit, minmax(230px, 1fr)); gap: 20px; }
     .feature {
       background: var(--card); border-radius: 16px; padding: 26px;
@@ -228,6 +236,22 @@
             <span class="btn-note">Free · Android 7.0 or newer (APK)</span>
           </div>
         </div>
+      </div>
+    </section>
+
+    <section class="block shots-block">
+      <div class="wrap">
+        <h2>See merkio in action</h2>
+      </div>
+      <div class="shots" tabindex="0" aria-label="See merkio in action">
+          <figure class="shot"><img src="/shots/en-01-einkauf.webp" width="540" height="960" loading="eager" decoding="async" alt="Tick it off – everyone sees it instantly" /></figure>
+          <figure class="shot"><img src="/shots/en-02-gruppe.webp" width="540" height="960" loading="eager" decoding="async" alt="Together with family, flatmates or club" /></figure>
+          <figure class="shot"><img src="/shots/en-03-rezept.webp" width="540" height="960" loading="lazy" decoding="async" alt="Import recipes, add ingredients to the list" /></figure>
+          <figure class="shot"><img src="/shots/en-04-vorrat.webp" width="540" height="960" loading="lazy" decoding="async" alt="Know what you have at home" /></figure>
+          <figure class="shot"><img src="/shots/en-05-barcode.webp" width="540" height="960" loading="lazy" decoding="async" alt="Scan instead of typing" /></figure>
+          <figure class="shot"><img src="/shots/en-06-todo.webp" width="540" height="960" loading="lazy" decoding="async" alt="Share tasks and get them done" /></figure>
+          <figure class="shot"><img src="/shots/en-07-notiz.webp" width="540" height="960" loading="lazy" decoding="async" alt="Notes for everything that matters" /></figure>
+          <figure class="shot"><img src="/shots/en-08-sortierung.webp" width="540" height="960" loading="lazy" decoding="async" alt="Sorted the way your store is laid out" /></figure>
       </div>
     </section>
 

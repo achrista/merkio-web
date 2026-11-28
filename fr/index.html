@@ -113,6 +113,14 @@
       text-align: center; margin-bottom: 40px;
     }
 
+    .shots-block { padding-bottom: 40px; }
+    .shots {
+      display: flex; gap: 18px; overflow-x: auto; scroll-snap-type: x mandatory;
+      padding: 4px max(20px, calc((100vw - 1100px) / 2)) 18px; scrollbar-width: thin;
+    }
+    .shot { flex: 0 0 auto; width: clamp(200px, 26vw, 260px); scroll-snap-align: center; }
+    .shot img { width: 100%; height: auto; display: block; border-radius: 18px; box-shadow: 0 10px 28px rgba(20,28,40,0.18); }
+
     .features { display: grid; grid-template-columns: repeat(auto-fit, minmax(230px, 1fr)); gap: 20px; }
     .feature {
       background: var(--card); border-radius: 16px; padding: 26px;
@@ -228,6 +236,22 @@
             <span class="btn-note">Gratuit · Android 7.0 ou plus récent (APK)</span>
           </div>
         </div>
+      </div>
+    </section>
+
+    <section class="block shots-block">
+      <div class="wrap">
+        <h2>Découvrez merkio</h2>
+      </div>
+      <div class="shots" tabindex="0" aria-label="Découvrez merkio">
+          <figure class="shot"><img src="/shots/fr-01-einkauf.webp" width="540" height="960" loading="eager" decoding="async" alt="Cochez – tout le monde le voit aussitôt" /></figure>
+          <figure class="shot"><img src="/shots/fr-02-gruppe.webp" width="540" height="960" loading="eager" decoding="async" alt="En famille, en coloc ou en association" /></figure>
+          <figure class="shot"><img src="/shots/fr-03-rezept.webp" width="540" height="960" loading="lazy" decoding="async" alt="Importez des recettes, ajoutez les ingrédients" /></figure>
+          <figure class="shot"><img src="/shots/fr-04-vorrat.webp" width="540" height="960" loading="lazy" decoding="async" alt="Sachez ce qu’il vous reste" /></figure>
+          <figure class="shot"><img src="/shots/fr-05-barcode.webp" width="540" height="960" loading="lazy" decoding="async" alt="Scannez au lieu de taper" /></figure>
+          <figure class="shot"><img src="/shots/fr-06-todo.webp" width="540" height="960" loading="lazy" decoding="async" alt="Répartissez et accomplissez les tâches" /></figure>
+          <figure class="shot"><img src="/shots/fr-07-notiz.webp" width="540" height="960" loading="lazy" decoding="async" alt="Des notes pour tout ce qui compte" /></figure>
+          <figure class="shot"><img src="/shots/fr-08-sortierung.webp" width="540" height="960" loading="lazy" decoding="async" alt="Triées selon le plan de votre magasin" /></figure>
       </div>
     </section>
 

@@ -30,6 +30,8 @@ const C = {
     btnNoteWeb: 'Kostenlos · ohne Installation · auch für iPhone & iPad',
     btnNoteAndroid: 'Kostenlos · Android 7.0 oder neuer (APK)',
     featuresTitle: 'Was merkio kann',
+    shotsTitle: "So sieht merkio aus",
+    shots: ["Abhaken – alle sehen es sofort", "Gemeinsam mit Familie, WG oder Verein", "Rezepte einlesen, Zutaten auf die Liste", "Wissen, was noch da ist", "Scannen statt tippen", "Aufgaben verteilen und erledigen", "Notizen für alles, was zählt", "Sortiert, wie dein Markt aufgebaut ist"],
     features: [
       { icon: '⚡', title: 'Echtzeit-Sync', desc: 'Hakt jemand einen Artikel ab, sehen es alle sofort – ohne Aktualisieren.' },
       { icon: '👨‍👩‍👧', title: 'Gruppen', desc: 'Lade Familie oder Mitbewohner per Einladungscode oder Link ein.' },
@@ -91,6 +93,8 @@ const C = {
     btnNoteWeb: 'Free · no install · works on iPhone & iPad too',
     btnNoteAndroid: 'Free · Android 7.0 or newer (APK)',
     featuresTitle: 'What merkio can do',
+    shotsTitle: "See merkio in action",
+    shots: ["Tick it off – everyone sees it instantly", "Together with family, flatmates or club", "Import recipes, add ingredients to the list", "Know what you have at home", "Scan instead of typing", "Share tasks and get them done", "Notes for everything that matters", "Sorted the way your store is laid out"],
     features: [
       { icon: '⚡', title: 'Real-time sync', desc: 'When someone checks off an item, everyone sees it instantly – no refresh needed.' },
       { icon: '👨‍👩‍👧', title: 'Groups', desc: 'Invite family or flatmates via invite code or link.' },
@@ -152,6 +156,8 @@ const C = {
     btnNoteWeb: 'Gratuit · sans installation · aussi pour iPhone & iPad',
     btnNoteAndroid: 'Gratuit · Android 7.0 ou plus récent (APK)',
     featuresTitle: 'Ce que merkio sait faire',
+    shotsTitle: "Découvrez merkio",
+    shots: ["Cochez – tout le monde le voit aussitôt", "En famille, en coloc ou en association", "Importez des recettes, ajoutez les ingrédients", "Sachez ce qu’il vous reste", "Scannez au lieu de taper", "Répartissez et accomplissez les tâches", "Des notes pour tout ce qui compte", "Triées selon le plan de votre magasin"],
     features: [
       { icon: '⚡', title: 'Synchro en temps réel', desc: 'Quand quelqu’un coche un article, tout le monde le voit aussitôt – sans rafraîchir.' },
       { icon: '👨‍👩‍👧', title: 'Groupes', desc: 'Invitez la famille ou les colocataires par code d’invitation ou lien.' },
@@ -261,6 +267,11 @@ function langbar(current) {
     const cls = l === current ? ' class="active"' : ''
     return `<a href="${pathFor(l)}"${cls} hreflang="${l}">${label}</a>`
   }).join('\n          ')
+}
+
+const SHOT_FILES = ['01-einkauf', '02-gruppe', '03-rezept', '04-vorrat', '05-barcode', '06-todo', '07-notiz', '08-sortierung']
+function shotsHtml(l, c) {
+  return SHOT_FILES.map((f, i) => `          <figure class="shot"><img src="/shots/${l}-${f}.webp" width="540" height="960" loading="${i < 2 ? 'eager' : 'lazy'}" decoding="async" alt="${esc(c.shots[i])}" /></figure>`).join('\n')
 }
 
 function featuresHtml(c) {
@@ -396,6 +407,14 @@ ${jsonLd(c, l)}
       text-align: center; margin-bottom: 40px;
     }
 
+    .shots-block { padding-bottom: 40px; }
+    .shots {
+      display: flex; gap: 18px; overflow-x: auto; scroll-snap-type: x mandatory;
+      padding: 4px max(20px, calc((100vw - 1100px) / 2)) 18px; scrollbar-width: thin;
+    }
+    .shot { flex: 0 0 auto; width: clamp(200px, 26vw, 260px); scroll-snap-align: center; }
+    .shot img { width: 100%; height: auto; display: block; border-radius: 18px; box-shadow: 0 10px 28px rgba(20,28,40,0.18); }
+
     .features { display: grid; grid-template-columns: repeat(auto-fit, minmax(230px, 1fr)); gap: 20px; }
     .feature {
       background: var(--card); border-radius: 16px; padding: 26px;
@@ -509,6 +528,15 @@ ${jsonLd(c, l)}
             <span class="btn-note">${c.btnNoteAndroid}</span>
           </div>
         </div>
+      </div>
+    </section>
+
+    <section class="block shots-block">
+      <div class="wrap">
+        <h2>${c.shotsTitle}</h2>
+      </div>
+      <div class="shots" tabindex="0" aria-label="${esc(c.shotsTitle)}">
+${shotsHtml(l, c)}
       </div>
     </section>
 
