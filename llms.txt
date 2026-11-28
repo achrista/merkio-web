@@ -20,7 +20,8 @@ merkio is a free, multilingual (German, English, French) app for using shared li
 
 ## Plattformen / Platforms
 - Web-App: https://app.merkio.de
-- Android-App (APK): https://merkio.de
+- Android-App bei Google Play: https://play.google.com/store/apps/details?id=com.merkio.app
+- Android-App als Direkt-Download (APK): https://merkio.de
 - Sprachen / Languages: Deutsch, English, Français
 
 ## Links
