@@ -72,7 +72,7 @@
         terms: "Nutzungsbedingungen",
         content: `
           <h1>Datenschutzerklärung</h1>
-          <p class="updated">Stand: November 2026</p>
+          <p class="updated">Stand: Dezember 2026</p>
           <p>Diese Erklärung gilt für die Website <strong>merkio.de</strong>, die Web-App <strong>app.merkio.de</strong>, die <strong>Merkio-Android-App</strong> sowie den zugehörigen Server (<strong>api.merkio.de</strong>) – zusammen „merkio".</p>
 
           <h2>1. Verantwortlicher</h2>
@@ -91,7 +91,10 @@
             <li><strong>Kontodaten:</strong> E-Mail-Adresse, Anzeige-/Kurzname, Passwort (ausschließlich als kryptografischer Hash), Spracheinstellung, Verifizierungsstatus.</li>
             <li><strong>Inhalte:</strong> von dir und deinen Gruppen erstellte Gruppen, Listen, Einträge (Artikel, Aufgaben, Notizen, Rezepte, Vorräte), Markt-Zuordnungen und Erledigt-Status.</li>
             <li><strong>Fehlerberichte:</strong> Stürzt die Android-App ab oder tritt in der Web-App oder auf dem Server ein Fehler auf, wird ein technischer Bericht erstellt: Fehlermeldung und Programmstelle, Zeitpunkt, App-Version, Gerätemodell bzw. Browser, Betriebssystem und eine zufällige Kennung der Installation. Deine Listeninhalte, dein Name und deine E-Mail-Adresse sind darin nicht enthalten.</li>
-            <li><strong>Push-Benachrichtigungen:</strong> Geräte-Token (Firebase Cloud Messaging), um Benachrichtigungen zuzustellen.</li>
+            <li><strong>Push-Benachrichtigungen:</strong> ein Geräte-Token (Firebase Cloud Messaging) je Gerät, auf dem du angemeldet bist, um Benachrichtigungen und Erinnerungen an Aufgaben zuzustellen. Eine Erinnerung enthält den Namen der Aufgabe und geht an die zuständigen Personen bzw., wenn niemand zuständig ist, an die Person, die die Aufgabe angelegt hat.</li>
+            <li><strong>Zeitzone:</strong> die Zeitzone deines Geräts (z. B. „Europe/Berlin“), damit Erinnerungen zur richtigen Uhrzeit kommen.</li>
+            <li><strong>Einkaufsverlauf der Gruppe:</strong> Für Vorschläge beim Eintippen merkt sich merkio je Gruppe, welche Artikel auf Einkaufslisten angelegt wurden – Name, Kategorie, zuletzt verwendete Menge und Einheit, wie oft und wann zuletzt. Der Verlauf ist nur für die Mitglieder dieser Gruppe sichtbar und wird mit der Gruppe gelöscht. Die Vorschläge kannst du in den Einstellungen ausblenden.</li>
+            <li><strong>Spracheingabe:</strong> Tippst du auf das Mikrofon, wandelt die Spracherkennung deines Geräts bzw. Browsers das Gesprochene in Text um. merkio erhält nur diesen Text, keine Tonaufnahme. Je nach Gerät und Browser läuft die Erkennung auf dem Gerät selbst oder beim Anbieter der Spracherkennung (z. B. Google oder Apple) nach dessen Bedingungen. Die Android-App fragt erst beim ersten Tippen auf das Mikrofon nach der Berechtigung.</li>
             <li><strong>Server-Logdaten:</strong> beim Hosting anfallende technische Daten wie IP-Adresse, Zeitpunkt und aufgerufene Ressource.</li>
             <li><strong>Lokale Speicherung:</strong> Anmelde-Token und Spracheinstellung werden lokal im Browser bzw. auf dem Gerät gespeichert. <strong>Keine Tracking-Cookies, keine Werbung.</strong></li>
             <li><strong>Reichweitenmessung (nur Website merkio.de):</strong> Um zu sehen, wie viele Besucher die Website hat und welche Seiten sie aufrufen, nutzen wir Cloudflare Web Analytics. Dafür lädt dein Browser ein kleines Skript von Cloudflare und meldet den Aufruf einer Seite mit Adresse, Zeitpunkt, Herkunftsseite (Referrer), Browser, Betriebssystem, Bildschirmgröße und Ladezeit. Cloudflare setzt dabei keine Cookies, speichert nichts in deinem Browser, bildet keine Nutzerprofile und erkennt dich weder auf dieser noch auf anderen Websites wieder; aus der IP-Adresse wird nur das Land abgeleitet. Wir sehen ausschließlich zusammengefasste Zahlen. Web-App und Android-App messen keine Nutzung.</li>
@@ -110,11 +113,12 @@
             <li><strong>Railway</strong> (Railway Corp.) – Hosting von Server und Datenbank.</li>
             <li><strong>GitHub Pages</strong> (GitHub, Inc.) – Auslieferung der Website und der Web-App.</li>
             <li><strong>Resend</strong> (Resend, Inc.) – Versand von System-E-Mails (Verifizierung, Einladungen).</li>
-            <li><strong>Anthropic</strong> (Anthropic PBC) – KI-Funktionen: Kategorisierung von Einträgen, Einlesen von Rezepten und allgemeiner Name gescannter Produkte (dafür nur Produktname, Marke und Kategorien laut OpenFoodFacts). Dabei wird der dafür eingegebene Text (z. B. Artikelname oder Rezept) zur Verarbeitung an Anthropic übermittelt; beim Einlesen eines Rezepts auch die dafür hochgeladene Datei (z. B. PDF, Foto) bzw. der Inhalt der angegebenen Webseite. Das fertige Rezept und sein Foto werden bei den Listen der Gruppe gespeichert.</li>
+            <li><strong>Anthropic</strong> (Anthropic PBC) – KI-Funktionen: Kategorisierung von Einträgen, Aufteilen einer gesprochenen Eingabe in einzelne Einträge, Einlesen von Rezepten und allgemeiner Name gescannter Produkte (dafür nur Produktname, Marke und Kategorien laut OpenFoodFacts). Dabei wird der dafür eingegebene Text (z. B. Artikelname oder Rezept) zur Verarbeitung an Anthropic übermittelt; beim Einlesen eines Rezepts auch die dafür hochgeladene Datei (z. B. PDF, Foto) bzw. der Inhalt der angegebenen Webseite. Das fertige Rezept und sein Foto werden bei den Listen der Gruppe gespeichert.</li>
             <li><strong>OpenFoodFacts</strong> – Produktvorschläge und Barcode-Scan: dein Suchbegriff bzw. die Nummer eines gescannten Strichcodes wird von unserem Server zur Abfrage an OpenFoodFacts (bzw. Open Beauty Facts / Open Products Facts) gesendet. Die Kamerabilder beim Scannen werden nur auf deinem Gerät ausgewertet und nicht übertragen.</li>
             <li><strong>Google Firebase Cloud Messaging</strong> (Google Ireland/LLC) – Zustellung von Push-Benachrichtigungen.</li>
             <li><strong>Google Firebase Crashlytics</strong> (Google Ireland/LLC) – Absturzberichte der Android-App.</li>
             <li><strong>GlitchTip</strong> (Burke Software and Consulting LLC, USA) – Fehlerberichte der Web-App und des Servers.</li>
+            <li><strong>Microsoft</strong> (Microsoft Ireland Operations Ltd.) – nur wenn du in der Web-App „Aus Microsoft To Do übernehmen“ wählst: Du meldest dich direkt bei Microsoft an und erlaubst dabei nur das Lesen deiner Aufgaben. Dein Browser ruft Listen und Aufgaben direkt bei Microsoft ab und schickt nur die zu übernehmenden an unseren Server, der sie als To-do-Listen deiner Gruppe speichert. Der Zugangsschlüssel von Microsoft bleibt im Browserfenster, geht nicht an unseren Server und wird nicht gespeichert. In Microsoft ändert sich nichts. Für die Anmeldung gelten die Datenschutzbestimmungen von Microsoft.</li>
             <li><strong>Cloudflare Web Analytics</strong> (Cloudflare, Inc., USA) – Reichweitenmessung der Website merkio.de. Cloudflare ist nach dem EU-US Data Privacy Framework zertifiziert.</li>
           </ul>
           <p>Einige dieser Anbieter können Daten außerhalb der EU (z. B. in den USA) verarbeiten. In diesen Fällen stützen wir die Übermittlung auf geeignete Garantien wie die Standardvertragsklauseln der EU-Kommission.</p>
@@ -124,7 +128,7 @@
 
           <h2 id="konto-loeschen">6. Speicherdauer und Löschung</h2>
           <p>Wir speichern deine Daten, solange dein Konto besteht. Du kannst dein Konto jederzeit selbst löschen – in der App bzw. Web-App unter „Einstellungen → Konto löschen". Alternativ genügt eine formlose E-Mail an <a href="mailto:mail@christa-web.de">mail@christa-web.de</a>.</p>
-          <p><strong>Was dabei gelöscht wird:</strong> dein Konto mit E-Mail-Adresse, Anzeige- und Namensangaben, dein Passwort, deine Gruppenmitgliedschaften sowie der Push-Token deines Geräts.</p>
+          <p><strong>Was dabei gelöscht wird:</strong> dein Konto mit E-Mail-Adresse, Anzeige- und Namensangaben, dein Passwort, deine Gruppenmitgliedschaften sowie die Push-Token deiner Geräte.</p>
           <p><strong>Was bestehen bleibt:</strong> Inhalte, die du in gemeinsam genutzten Gruppen angelegt hast (Listen, Einträge, Notizen), verbleiben bei der jeweiligen Gruppe, damit die übrigen Mitglieder weiterarbeiten können – der Bezug zu deiner Person wird dabei entfernt. Sollen auch diese Inhalte verschwinden, lösche sie vor der Kontolöschung in der App oder schreib uns.</p>
           <p>Einzelne Daten kannst du jederzeit löschen, ohne dein Konto aufzugeben: Einträge, Listen und Notizen lassen sich in der App direkt entfernen. Über die genannten Löschungen hinaus bewahren wir nichts auf, soweit keine gesetzlichen Aufbewahrungspflichten bestehen.</p>
 
@@ -147,7 +151,7 @@
         terms: "Terms of Use",
         content: `
           <h1>Privacy Policy</h1>
-          <p class="updated">Last updated: November 2026</p>
+          <p class="updated">Last updated: December 2026</p>
           <p>This policy applies to the website <strong>merkio.de</strong>, the web app <strong>app.merkio.de</strong>, the <strong>Merkio Android app</strong> and the associated server (<strong>api.merkio.de</strong>) – together "merkio".</p>
 
           <h2>1. Controller</h2>
@@ -166,7 +170,10 @@
             <li><strong>Account data:</strong> email address, display/short name, password (stored only as a cryptographic hash), language preference, verification status.</li>
             <li><strong>Content:</strong> the groups, lists, entries (items, tasks, notes, recipes, pantry items), store assignments and completion status you and your groups create.</li>
             <li><strong>Error reports:</strong> if the Android app crashes or an error occurs in the web app or on the server, a technical report is created: error message and code location, time, app version, device model or browser, operating system and a random identifier of the installation. It does not contain your list content, your name or your email address.</li>
-            <li><strong>Push notifications:</strong> a device token (Firebase Cloud Messaging) used to deliver notifications.</li>
+            <li><strong>Push notifications:</strong> a device token (Firebase Cloud Messaging) for each device you are signed in on, used to deliver notifications and task reminders. A reminder contains the name of the task and goes to the assignees or, if nobody is assigned, to the person who created the task.</li>
+            <li><strong>Time zone:</strong> your device's time zone (e.g. “Europe/Berlin”) so that reminders arrive at the right time.</li>
+            <li><strong>Group shopping history:</strong> to suggest items as you type, merkio keeps track, per group, of which items were added to shopping lists – name, category, last quantity and unit used, how often and when last. The history is visible only to the members of that group and is deleted together with the group. You can hide the suggestions in the settings.</li>
+            <li><strong>Voice input:</strong> when you tap the microphone, the speech recognition of your device or browser turns what you say into text. merkio receives only that text, never a sound recording. Depending on the device and browser, recognition runs on the device itself or at the provider of the speech recognition (e.g. Google or Apple) under its terms. The Android app asks for the permission only the first time you tap the microphone.</li>
             <li><strong>Server logs:</strong> technical data generated by hosting, such as IP address, timestamp and the requested resource.</li>
             <li><strong>Local storage:</strong> login tokens and your language setting are stored locally in the browser or on the device. <strong>No tracking cookies, no advertising.</strong></li>
             <li><strong>Audience measurement (website merkio.de only):</strong> to see how many visitors the website has and which pages they open, we use Cloudflare Web Analytics. For this, your browser loads a small script from Cloudflare and reports each page view with address, time, referring page (referrer), browser, operating system, screen size and loading time. Cloudflare sets no cookies, stores nothing in your browser, builds no user profiles and does not recognise you again, neither on this website nor on others; only the country is derived from the IP address. We only see aggregated figures. The web app and the Android app do not measure usage.</li>
@@ -185,11 +192,12 @@
             <li><strong>Railway</strong> (Railway Corp.) – hosting of the server and database.</li>
             <li><strong>GitHub Pages</strong> (GitHub, Inc.) – delivery of the website and web app.</li>
             <li><strong>Resend</strong> (Resend, Inc.) – sending of system emails (verification, invitations).</li>
-            <li><strong>Anthropic</strong> (Anthropic PBC) – AI features: categorising entries, importing recipes and the general name of scanned products (only the product name, brand and categories from OpenFoodFacts are used for this). The text you enter for this (e.g. an item name or recipe) is sent to Anthropic for processing; when importing a recipe, so is the file you upload for it (e.g. a PDF or photo) or the content of the web page you specify. The resulting recipe and its photo are stored with the group’s lists.</li>
+            <li><strong>Anthropic</strong> (Anthropic PBC) – AI features: categorising entries, splitting spoken input into separate entries, importing recipes and the general name of scanned products (only the product name, brand and categories from OpenFoodFacts are used for this). The text you enter for this (e.g. an item name or recipe) is sent to Anthropic for processing; when importing a recipe, so is the file you upload for it (e.g. a PDF or photo) or the content of the web page you specify. The resulting recipe and its photo are stored with the group’s lists.</li>
             <li><strong>OpenFoodFacts</strong> – product suggestions and barcode scanning: your search term or the number of a scanned barcode is sent from our server to OpenFoodFacts (or Open Beauty Facts / Open Products Facts) for the lookup. Camera images taken while scanning are only processed on your device and are not transmitted.</li>
             <li><strong>Google Firebase Cloud Messaging</strong> (Google Ireland/LLC) – delivery of push notifications.</li>
             <li><strong>Google Firebase Crashlytics</strong> (Google Ireland/LLC) – crash reports of the Android app.</li>
             <li><strong>GlitchTip</strong> (Burke Software and Consulting LLC, USA) – error reports of the web app and the server.</li>
+            <li><strong>Microsoft</strong> (Microsoft Ireland Operations Ltd.) – only if you choose “Import from Microsoft To Do” in the web app: you sign in directly with Microsoft and allow read access to your tasks only. Your browser fetches lists and tasks directly from Microsoft and sends only those to be imported to our server, which stores them as to-do lists of your group. Microsoft's access token stays in the browser window; it is not sent to our server and not stored. Nothing changes in Microsoft. Microsoft's privacy terms apply to the sign-in.</li>
             <li><strong>Cloudflare Web Analytics</strong> (Cloudflare, Inc., USA) – audience measurement of the website merkio.de. Cloudflare is certified under the EU-US Data Privacy Framework.</li>
           </ul>
           <p>Some of these providers may process data outside the EU (e.g. in the USA). In such cases we rely on appropriate safeguards such as the EU Commission's Standard Contractual Clauses.</p>
@@ -199,7 +207,7 @@
 
           <h2 id="konto-loeschen">6. Retention and deletion</h2>
           <p>We store your data for as long as your account exists. You can delete your account at any time yourself – in the app or web app under "Settings → Delete account". Alternatively, an informal email to <a href="mailto:mail@christa-web.de">mail@christa-web.de</a> is sufficient.</p>
-          <p><strong>What is deleted:</strong> your account including email address, display and name details, your password, your group memberships and your device's push token.</p>
+          <p><strong>What is deleted:</strong> your account including email address, display and name details, your password, your group memberships and the push tokens of your devices.</p>
           <p><strong>What remains:</strong> content you created in shared groups (lists, items, notes) stays with that group so the other members can carry on – the link to you personally is removed. If you want this content gone as well, delete it in the app before deleting your account, or write to us.</p>
           <p>You can delete individual data at any time without giving up your account: items, lists and notes can be removed directly in the app. Beyond the deletions described above we retain nothing, unless statutory retention obligations apply.</p>
 
@@ -222,7 +230,7 @@
         terms: "Conditions d’utilisation",
         content: `
           <h1>Politique de confidentialité</h1>
-          <p class="updated">Dernière mise à jour : novembre 2026</p>
+          <p class="updated">Dernière mise à jour : décembre 2026</p>
           <p>Cette politique s’applique au site <strong>merkio.de</strong>, à l’appli web <strong>app.merkio.de</strong>, à l’<strong>application Android Merkio</strong> et au serveur associé (<strong>api.merkio.de</strong>) – ensemble « merkio ».</p>
 
           <h2>1. Responsable du traitement</h2>
@@ -241,7 +249,10 @@
             <li><strong>Données de compte :</strong> adresse e-mail, nom d’affichage/abrégé, mot de passe (stocké uniquement sous forme de hachage cryptographique), préférence de langue, statut de vérification.</li>
             <li><strong>Contenus :</strong> les groupes, listes, entrées (articles, tâches, notes, recettes, provisions), affectations de magasins et statuts d’achèvement que vous et vos groupes créez.</li>
             <li><strong>Rapports d’erreur :</strong> si l’application Android plante ou si une erreur survient dans l’appli web ou sur le serveur, un rapport technique est créé : message d’erreur et emplacement dans le code, heure, version de l’appli, modèle d’appareil ou navigateur, système d’exploitation et un identifiant aléatoire de l’installation. Il ne contient ni le contenu de vos listes, ni votre nom, ni votre adresse e-mail.</li>
-            <li><strong>Notifications push :</strong> un jeton d’appareil (Firebase Cloud Messaging) servant à délivrer les notifications.</li>
+            <li><strong>Notifications push :</strong> un jeton (Firebase Cloud Messaging) pour chaque appareil sur lequel vous êtes connecté, servant à délivrer les notifications et les rappels de tâches. Un rappel contient le nom de la tâche et est envoyé aux responsables ou, si personne n’est désigné, à la personne qui a créé la tâche.</li>
+            <li><strong>Fuseau horaire :</strong> le fuseau horaire de votre appareil (p. ex. « Europe/Paris »), pour que les rappels arrivent à la bonne heure.</li>
+            <li><strong>Historique d’achats du groupe :</strong> pour proposer des articles pendant la saisie, merkio retient, par groupe, quels articles ont été ajoutés aux listes de courses – nom, catégorie, dernière quantité et unité utilisées, fréquence et dernière date. L’historique n’est visible que par les membres de ce groupe et est supprimé avec le groupe. Vous pouvez masquer les propositions dans les paramètres.</li>
+            <li><strong>Saisie vocale :</strong> lorsque vous touchez le micro, la reconnaissance vocale de votre appareil ou de votre navigateur transforme vos paroles en texte. merkio ne reçoit que ce texte, jamais d’enregistrement sonore. Selon l’appareil et le navigateur, la reconnaissance a lieu sur l’appareil lui-même ou chez le fournisseur de la reconnaissance vocale (p. ex. Google ou Apple), selon ses conditions. L’appli Android ne demande l’autorisation qu’au premier appui sur le micro.</li>
             <li><strong>Journaux du serveur :</strong> données techniques générées par l’hébergement, telles que l’adresse IP, l’horodatage et la ressource demandée.</li>
             <li><strong>Stockage local :</strong> les jetons de connexion et votre préférence de langue sont stockés localement dans le navigateur ou sur l’appareil. <strong>Aucun cookie de suivi, aucune publicité.</strong></li>
             <li><strong>Mesure d’audience (site merkio.de uniquement) :</strong> pour savoir combien de visiteurs le site reçoit et quelles pages ils consultent, nous utilisons Cloudflare Web Analytics. Votre navigateur charge pour cela un petit script de Cloudflare et signale chaque page consultée avec l’adresse, l’heure, la page de provenance (referrer), le navigateur, le système d’exploitation, la taille de l’écran et le temps de chargement. Cloudflare ne dépose aucun cookie, n’enregistre rien dans votre navigateur, ne crée aucun profil et ne vous reconnaît pas, ni sur ce site ni sur d’autres ; seul le pays est déduit de l’adresse IP. Nous ne voyons que des chiffres agrégés. L’appli web et l’application Android ne mesurent pas l’utilisation.</li>
@@ -260,11 +271,12 @@
             <li><strong>Railway</strong> (Railway Corp.) – hébergement du serveur et de la base de données.</li>
             <li><strong>GitHub Pages</strong> (GitHub, Inc.) – diffusion du site et de l’appli web.</li>
             <li><strong>Resend</strong> (Resend, Inc.) – envoi des e-mails système (vérification, invitations).</li>
-            <li><strong>Anthropic</strong> (Anthropic PBC) – fonctions d’IA : catégorisation des entrées, import de recettes et nom général des produits scannés (seuls le nom du produit, la marque et les catégories issus d’OpenFoodFacts sont utilisés). Le texte que vous saisissez à cette fin (p. ex. un nom d’article ou une recette) est transmis à Anthropic pour traitement ; lors de l’import d’une recette, il en va de même du fichier que vous téléversez (p. ex. PDF, photo) ou du contenu de la page web indiquée. La recette obtenue et sa photo sont enregistrées avec les listes du groupe.</li>
+            <li><strong>Anthropic</strong> (Anthropic PBC) – fonctions d’IA : catégorisation des entrées, découpage d’une saisie vocale en entrées distinctes, import de recettes et nom général des produits scannés (seuls le nom du produit, la marque et les catégories issus d’OpenFoodFacts sont utilisés). Le texte que vous saisissez à cette fin (p. ex. un nom d’article ou une recette) est transmis à Anthropic pour traitement ; lors de l’import d’une recette, il en va de même du fichier que vous téléversez (p. ex. PDF, photo) ou du contenu de la page web indiquée. La recette obtenue et sa photo sont enregistrées avec les listes du groupe.</li>
             <li><strong>OpenFoodFacts</strong> – suggestions de produits et scan de codes-barres : votre terme de recherche ou le numéro d’un code-barres scanné est envoyé par notre serveur à OpenFoodFacts (ou Open Beauty Facts / Open Products Facts) pour la recherche. Les images de l’appareil photo lors du scan sont analysées uniquement sur votre appareil et ne sont pas transmises.</li>
             <li><strong>Google Firebase Cloud Messaging</strong> (Google Ireland/LLC) – distribution des notifications push.</li>
             <li><strong>Google Firebase Crashlytics</strong> (Google Ireland/LLC) – rapports de plantage de l’application Android.</li>
             <li><strong>GlitchTip</strong> (Burke Software and Consulting LLC, États-Unis) – rapports d’erreur de l’appli web et du serveur.</li>
+            <li><strong>Microsoft</strong> (Microsoft Ireland Operations Ltd.) – uniquement si vous choisissez « Importer depuis Microsoft To Do » dans l’appli web : vous vous connectez directement chez Microsoft et n’autorisez que la lecture de vos tâches. Votre navigateur récupère les listes et les tâches directement chez Microsoft et n’envoie à notre serveur que celles à reprendre, qu’il enregistre comme listes de tâches de votre groupe. Le jeton d’accès de Microsoft reste dans la fenêtre du navigateur ; il n’est ni envoyé à notre serveur ni enregistré. Rien ne change chez Microsoft. La connexion est soumise aux règles de confidentialité de Microsoft.</li>
             <li><strong>Cloudflare Web Analytics</strong> (Cloudflare, Inc., États-Unis) – mesure d’audience du site merkio.de. Cloudflare est certifiée selon l’EU-US Data Privacy Framework.</li>
           </ul>
           <p>Certains de ces prestataires peuvent traiter des données en dehors de l’UE (p. ex. aux États-Unis). Dans ces cas, nous nous appuyons sur des garanties appropriées telles que les clauses contractuelles types de la Commission européenne.</p>
@@ -274,7 +286,7 @@
 
           <h2 id="konto-loeschen">6. Durée de conservation et suppression</h2>
           <p>Nous conservons vos données tant que votre compte existe. Vous pouvez supprimer votre compte à tout moment vous-même – dans l’appli ou l’appli web sous « Paramètres → Supprimer le compte ». Un simple e-mail à <a href="mailto:mail@christa-web.de">mail@christa-web.de</a> suffit également.</p>
-          <p><strong>Ce qui est supprimé :</strong> votre compte avec l’adresse e-mail, votre nom et nom affiché, votre mot de passe, vos adhésions aux groupes ainsi que le jeton de notification de votre appareil.</p>
+          <p><strong>Ce qui est supprimé :</strong> votre compte avec l’adresse e-mail, votre nom et nom affiché, votre mot de passe, vos adhésions aux groupes ainsi que les jetons de notification de vos appareils.</p>
           <p><strong>Ce qui subsiste :</strong> les contenus que vous avez créés dans des groupes partagés (listes, articles, notes) restent dans le groupe concerné afin que les autres membres puissent continuer – le lien avec votre personne est supprimé. Si vous souhaitez également faire disparaître ces contenus, supprimez-les dans l’appli avant de supprimer votre compte, ou écrivez-nous.</p>
           <p>Vous pouvez supprimer des données isolées à tout moment sans renoncer à votre compte : articles, listes et notes se suppriment directement dans l’appli. Au-delà des suppressions décrites, nous ne conservons rien, sauf obligation légale de conservation.</p>
 
